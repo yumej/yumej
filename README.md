@@ -22,7 +22,7 @@
 
 ⤷ **I AM BLACK** .ᐟ.ᐟ (adding this bc when i say the n-word ppl automatically assume im a white bigot cus apparently black ppl dont play pt or smthing idk)
 
-not really talkative <img width="15" height="15" alt="blush" src="https://decohoard.carrd.co/assets/images/gallery127/35320eb9.gif?v=e0827b7e" /> ! !    but if i see a skin i like ill say something c:
+not really talkative pomytown cosplayer ^.^ <img width="15" height="15" alt="blush" src="https://decohoard.carrd.co/assets/images/gallery127/35320eb9.gif?v=e0827b7e" /> ! !    quiet BUT if i see a skin i like , ill say something ! c: mayb
 
 im vry forgetful so if i forget who u r mb U_U <img width="15" height="15" alt="pawsu" src="https://decohoard.carrd.co/assets/images/gallery135/cce5d634.gif?v=e0827b7e" />
 
