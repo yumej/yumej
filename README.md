@@ -5,6 +5,10 @@
   
 <img width="200" height="200" alt="204" src="https://64.media.tumblr.com/59dc1374fe660032c9e91b334b2cd35d/8b2562b8d930aed5-cd/s100x200/6f809a1d9b21c4d4c5fb3dcc506b2ea0fb84fc0e.gifv" />
 
+<div align="center"> 
+
+<img width="700" height="400" alt="204" src="https://media.discordapp.net/attachments/1511886153031225345/1578260525660373012/cuuuutteeee.png?ex=6b138d27&is=6b123ba7&hm=9f3ce9cb6fb2d6e2a3a654ca80e0301146199b654cadeb87f355c7f2f4a1b7d3&format=webp&quality=lossless&width=1280&height=768" />
+
 <div align="center">
   
 
@@ -129,6 +133,12 @@ erm ya thats it ^.^ ill add more ifi feel like it
 <br>
 <br>
 
+<img width="600" height="100" alt="this-user-is-dating-curly" src="https://64.media.tumblr.com/b9eb903ff95af5272eda00d50575069d/64f76762ea5dccf0-26/s540x810/b95461a3e3f93cfb37b9d205d75de3dac46bfa16.jpg" />
+
+<br>
+<br>
+<br>
+<br>
 <img width="400" height="40" alt="FAGGOT-SWAGGER" src="https://64.media.tumblr.com/b9964cb2a8afe37f3552248d9f7576e6/5d31124cf9e14779-a1/s250x400/bc3ea81a03b5eeb116af1a96914c3ad1b8e64e97.gifv" />
 
 
